@@ -1,6 +1,3 @@
-# Ignore the large AppImage binary
-*.AppImage
-
 # Ignore generated packages
 *.tar.gz
 *.zip
