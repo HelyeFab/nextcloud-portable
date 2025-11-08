@@ -1,0 +1,18 @@
+# Ignore the large AppImage binary
+*.AppImage
+
+# Ignore generated packages
+*.tar.gz
+*.zip
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore backup files
+*.backup
+*.backup_*
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
