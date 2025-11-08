@@ -13,3 +13,6 @@ logs/
 # Ignore OS files
 .DS_Store
 Thumbs.db
+
+# Ignore AppImage (too large for GitHub - 185MB)
+*.AppImage
